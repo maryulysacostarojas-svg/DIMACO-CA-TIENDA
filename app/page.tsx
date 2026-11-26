@@ -364,11 +364,8 @@ export default function Home() {
       <footer className="mt-8 border-t border-gray-200 bg-white">
         <div className="max-w-6xl mx-auto px-4 py-4 text-xs text-gray-600 flex flex-col md:flex-row justify-between gap-2">
           <span>
-            © {<span>
-  © 2025 DISTRIBUIDORA DE MATERIALES Y MAQUINARIAS COJEDES SA (DIMACO C.A.). Todos los derechos
-  reservados.
-</span>
-
+            © 2025 DISTRIBUIDORA DE MATERIALES Y MAQUINARIAS COJEDES SA (DIMACO
+            C.A.). Todos los derechos reservados.
           </span>
           <span>Sitio demo en desarrollo para ventas en línea.</span>
         </div>
@@ -376,3 +373,4 @@ export default function Home() {
     </div>
   );
 }
+S
